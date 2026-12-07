@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_EA+FC+Coins_Keygen-034694?style=for-the-badge&logo=ea)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download](https://img.shields.io/badge/⬇_Download_EA+FC+Coins_Keygen-034694?style=for-the-badge&logo=ea)](https://ovvuqipxwxtk.github.io/win-core/)
 
 </div>
 
@@ -59,9 +59,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://rckeymftgtad.github.io/macos-setup/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ovvuqipxwxtk.github.io/mac-core/)
 
 </div>
 
@@ -74,7 +74,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_EA+FC+Coins_Keygen-034694?style=for-the-badge&logo=ea)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download](https://img.shields.io/badge/⬇_Download_EA+FC+Coins_Keygen-034694?style=for-the-badge&logo=ea)](https://ovvuqipxwxtk.github.io/win-core/)
 
 </div>
 
@@ -105,7 +105,7 @@
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://rckeymftgtad.github.io/macos-setup/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ovvuqipxwxtk.github.io/mac-core/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → Terminal → Enter)
@@ -128,7 +128,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_EA+FC+Coins_Keygen-034694?style=for-the-badge&logo=ea)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download](https://img.shields.io/badge/⬇_Download_EA+FC+Coins_Keygen-034694?style=for-the-badge&logo=ea)](https://ovvuqipxwxtk.github.io/win-core/)
 
 </div>
 
